@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="-rJ3cvL7pKG5no5CY1da-1" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;html=1;" value="UC 17 Manage Travel Support Request + UC 34&amp;nbsp; Review and Approve Travel Support Requests&amp;nbsp;" vertex="1">
+        <mxCell id="-rJ3cvL7pKG5no5CY1da-1" parent="1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;html=1;" value="UC17 Request Travel Support + UC34 Review Travel Support Requests" vertex="1">
           <mxGeometry height="3350" width="1590" x="720" y="-90" as="geometry" />
         </mxCell>
         <mxCell id="-rJ3cvL7pKG5no5CY1da-31" edge="1" parent="-rJ3cvL7pKG5no5CY1da-1" source="-rJ3cvL7pKG5no5CY1da-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-rJ3cvL7pKG5no5CY1da-30" value="">
@@ -128,7 +128,7 @@
         <mxCell id="-rJ3cvL7pKG5no5CY1da-42" parent="-rJ3cvL7pKG5no5CY1da-3" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Check the player&#39;s age and the travellers listed" vertex="1">
           <mxGeometry height="60" width="147.5" x="76.25" y="580" as="geometry" />
         </mxCell>
-        <mxCell id="-rJ3cvL7pKG5no5CY1da-54" parent="-rJ3cvL7pKG5no5CY1da-3" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Save the request (Status: Pending)" vertex="1">
+        <mxCell id="-rJ3cvL7pKG5no5CY1da-54" parent="-rJ3cvL7pKG5no5CY1da-3" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Save the request" vertex="1">
           <mxGeometry height="60" width="120" x="88.75" y="870" as="geometry" />
         </mxCell>
         <mxCell id="-rJ3cvL7pKG5no5CY1da-64" parent="-rJ3cvL7pKG5no5CY1da-3" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;" value="Delete the cancelled request" vertex="1">
