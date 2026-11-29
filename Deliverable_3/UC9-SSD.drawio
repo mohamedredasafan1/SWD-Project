@@ -1,0 +1,112 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="7k0xa9JzP5kN8faGGPeS">
+    <mxGraphModel dx="1776" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="htcHvjqMXveUzxsXspYs-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;startArrow=none;startFill=0;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="239.9999999999999" as="sourcePoint" />
+            <mxPoint x="430" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;points=[[0.25,0.1,0,0,0],[0.5,0,0,0,0],[0.75,0.1,0,0,0],[0,0.3333333333333333,0,0,0],[0,1,0,0,0],[1,0.3333333333333333,0,0,0],[1,1,0,0,0],[0.5,0.5,0,0,0],[0.666667,0.5,0,0,0]];" value="Scout" vertex="1">
+          <mxGeometry height="60" width="30" x="410" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1240" y="240" as="sourcePoint" />
+            <mxPoint x="1240" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":&lt;u&gt;System&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1180" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-9" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="430" y="270" as="sourcePoint" />
+            <mxPoint x="1240" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-10" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1240" y="380" as="sourcePoint" />
+            <mxPoint x="430" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="shortListPlayer(scoutID,playerID)" vertex="1">
+          <mxGeometry height="30" width="60" x="790" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="player already exist in the shortlist" vertex="1">
+          <mxGeometry height="30" width="240" x="700" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-13" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="540" width="910" x="380" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[player already in shortlist]" vertex="1">
+          <mxGeometry height="30" width="180" x="420" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[unverified age]" vertex="1">
+          <mxGeometry height="30" width="110" x="430" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-19" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1240" y="460" as="sourcePoint" />
+            <mxPoint x="430" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="cant shortlist player until age is verified" vertex="1">
+          <mxGeometry height="30" width="260" x="690" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[player is in woman&#39;s league]" vertex="1">
+          <mxGeometry height="30" width="160" x="440" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-22" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1240" y="540" as="sourcePoint" />
+            <mxPoint x="430" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="scout isn&#39;t assigned to this league" vertex="1">
+          <mxGeometry height="30" width="260" x="695" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-27" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1240" y="620" as="sourcePoint" />
+            <mxPoint x="430" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[else]" vertex="1">
+          <mxGeometry height="30" width="40" x="440" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="confirmation and player details" vertex="1">
+          <mxGeometry height="30" width="260" x="695" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-30" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="opt" vertex="1">
+          <mxGeometry height="160" width="850" x="410" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[two scouts from the same academy shortlist the same player]" vertex="1">
+          <mxGeometry height="30" width="350" x="430" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="the head of recruitment notified to decides who follows him" vertex="1">
+          <mxGeometry height="30" width="315" x="695" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-33" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1240" y="740" as="sourcePoint" />
+            <mxPoint x="430" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htcHvjqMXveUzxsXspYs-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="assumption: the player is already in this scout&#39;s shortlist" vertex="1">
+          <mxGeometry height="30" width="330" x="50" y="1050" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
