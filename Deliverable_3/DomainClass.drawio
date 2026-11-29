@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5krNQVGcxKWDe7Kw-sxQ">
-    <mxGraphModel dx="2987" dy="2141" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2334" dy="1822" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -31,6 +31,11 @@
         </mxCell>
         <mxCell id="TILpnk4rLruJnL-DRI77-142" edge="1" parent="1" source="7r8uQYFz_RB78KVKoIdR-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="TILpnk4rLruJnL-DRI77-136">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-1" edge="1" parent="1" source="7r8uQYFz_RB78KVKoIdR-22" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.015;entryY=0.381;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="JRYuDTi8HE8pOminchyx-3">
+          <mxGeometry relative="1" x="-0.2188" as="geometry">
+            <mxPoint x="1220" y="550" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="7r8uQYFz_RB78KVKoIdR-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="Parent" vertex="1">
           <mxGeometry height="110" width="170" x="960" y="495" as="geometry" />
@@ -475,6 +480,21 @@
         </mxCell>
         <mxCell id="TILpnk4rLruJnL-DRI77-157" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="0..*" vertex="1">
           <mxGeometry height="30" width="60" x="-630" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-2" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="Message" vertex="1">
+          <mxGeometry height="88" width="160" x="1300" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-3" parent="JRYuDTi8HE8pOminchyx-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="MessageID&lt;div&gt;SendDate&lt;/div&gt;&lt;div&gt;Content&lt;/div&gt;" vertex="1">
+          <mxGeometry height="59" width="160" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="1250" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="1110" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="JRYuDTi8HE8pOminchyx-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="sent to" vertex="1">
+          <mxGeometry height="30" width="60" x="1170" y="525" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
