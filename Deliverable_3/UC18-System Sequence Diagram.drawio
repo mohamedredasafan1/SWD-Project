@@ -67,7 +67,7 @@
         <mxCell id="cMrlbXbESEpA242rCalq-48" parent="tJTcnVUhKBST7e9WXRij-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="enterScores(playerID, technical, tactical, physical, attitude)" vertex="1">
           <mxGeometry height="30" width="390" x="185" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="cMrlbXbESEpA242rCalq-51" parent="tJTcnVUhKBST7e9WXRij-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[all four scores entered and within range]" vertex="1">
+        <mxCell id="cMrlbXbESEpA242rCalq-51" parent="tJTcnVUhKBST7e9WXRij-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[player not scored yet and all four scores entered and within range]" vertex="1">
           <mxGeometry height="30" width="260" x="20" y="510" as="geometry" />
         </mxCell>
         <mxCell id="cMrlbXbESEpA242rCalq-54" parent="tJTcnVUhKBST7e9WXRij-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="scores are final message" vertex="1">
