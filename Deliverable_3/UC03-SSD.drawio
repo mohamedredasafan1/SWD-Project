@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="3NRVeElPOqfegrkN3Ufh">
+    <mxGraphModel dx="867" dy="456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="whPDSgB0sLrLsUooDv7w-7" edge="1" parent="1" source="whPDSgB0sLrLsUooDv7w-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Parent" vertex="1">
+          <mxGeometry height="100" width="50" x="230" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-8" edge="1" parent="1" source="whPDSgB0sLrLsUooDv7w-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="70" width="160" x="500" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Youth Scouting System" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="openConcentPage(playerID)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="260" y="200" as="sourcePoint" />
+            <mxPoint x="579" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="showConcentStatus()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="240" as="sourcePoint" />
+            <mxPoint x="260" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-11" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;dashed=1;" value="alt" vertex="1">
+          <mxGeometry height="380" width="460" x="199.54" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Parent gives concent]" vertex="1">
+          <mxGeometry height="30" width="130" x="364.54" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="sendConcent(playerID, agreementOnConcent)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="259.54" y="460" as="sourcePoint" />
+            <mxPoint x="589.54" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="confirmConcent(newConcentStatus)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="500" as="sourcePoint" />
+            <mxPoint x="260" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-15" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.001;entryY=0.287;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.283;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="199.53999999999996" y="530" as="sourcePoint" />
+            <mxPoint x="660" y="531.96" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Parent changes concent]" vertex="1">
+          <mxGeometry height="30" width="140" x="359.54" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="sendUpdatedConcent(playerID, newConcent)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="249.00000000000003" y="590" as="sourcePoint" />
+            <mxPoint x="579" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="confirmUpdate(newConcentStatus)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="630" as="sourcePoint" />
+            <mxPoint x="260" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-19" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.002;exitY=0.551;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.553;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200.4599999999998" y="660" as="sourcePoint" />
+            <mxPoint x="660" y="660.9799999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Parent withdraws concent]" vertex="1">
+          <mxGeometry height="30" width="150" x="354.54" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="withdrawConcent(playerID)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="250.00000000000003" y="720" as="sourcePoint" />
+            <mxPoint x="580" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="confirmWithdrawal(newConcentStatus)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="760" as="sourcePoint" />
+            <mxPoint x="259.54" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-23" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;dashed=1;" value="loop" vertex="1">
+          <mxGeometry height="130" width="540" x="140" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[while parent doesn&#39;t pick anything and sends]&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="260" x="290" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="sendConcent(playerID, nothing)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="260" y="310" as="sourcePoint" />
+            <mxPoint x="580" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPDSgB0sLrLsUooDv7w-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="showErrorMessage(&quot;Pick at least one&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="350" as="sourcePoint" />
+            <mxPoint x="260" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
