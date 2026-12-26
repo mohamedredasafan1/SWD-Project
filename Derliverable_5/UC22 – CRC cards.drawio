@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="u0QMTFT8Ql5q9EM-iheZ">
+    <mxGraphModel dx="1414" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Front:&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="690" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="800" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageWindow" vertex="1">
+          <mxGeometry height="45" width="200" x="800" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="accept player and message&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;display who received it&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="800" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageHandler" vertex="1">
+          <mxGeometry height="100" width="100" x="900" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="1070" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageHandler" vertex="1">
+          <mxGeometry height="45" width="200" x="1070" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="accept send request&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;create message&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;send it to parent&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="1070" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PlayerDA&lt;div&gt;Player&lt;/div&gt;&lt;div&gt;Message&lt;/div&gt;&lt;div&gt;MessageDA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="1170" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="1320" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Player" vertex="1">
+          <mxGeometry height="45" width="200" x="1320" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="know its parent&lt;div&gt;know its age&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="1320" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent" vertex="1">
+          <mxGeometry height="100" width="100" x="1420" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="1835" y="712.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Message" vertex="1">
+          <mxGeometry height="45" width="200" x="1835" y="712.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="know its content and receiver" vertex="1">
+          <mxGeometry height="100" width="100" x="1835" y="757.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent" vertex="1">
+          <mxGeometry height="100" width="100" x="1935" y="757.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="2100" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PlayerDA" vertex="1">
+          <mxGeometry height="45" width="200" x="2100" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="read player and parent" vertex="1">
+          <mxGeometry height="100" width="100" x="2100" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Player&lt;div&gt;Parent&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="2200" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" x="2370" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageDA" vertex="1">
+          <mxGeometry height="45" width="200" x="2370" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="save message" vertex="1">
+          <mxGeometry height="100" width="100" x="2370" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Message" vertex="1">
+          <mxGeometry height="100" width="100" x="2470" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;Back:&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="690" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-27" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="800" y="992.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-28" parent="OpTAvtOvmZwIAuAuV4Do-27" style="rounded=0;whiteSpace=wrap;html=1;" value="Attributes:&lt;div&gt;(none)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-29" parent="OpTAvtOvmZwIAuAuV4Do-27" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageWindow" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-30" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="1060" y="992.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-31" parent="OpTAvtOvmZwIAuAuV4Do-30" style="rounded=0;whiteSpace=wrap;html=1;" value="Attributes:&lt;div&gt;(none)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-32" parent="OpTAvtOvmZwIAuAuV4Do-30" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageHandler" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-33" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="170" width="200" x="1320" y="992.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-34" parent="OpTAvtOvmZwIAuAuV4Do-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Attributes:&lt;div&gt;playerID&lt;/div&gt;&lt;div&gt;name&lt;/div&gt;&lt;div&gt;dateOfBirth&lt;/div&gt;&lt;div&gt;gender&lt;/div&gt;&lt;div&gt;position&lt;/div&gt;&lt;div&gt;profileStatus&lt;/div&gt;&lt;div&gt;fedCheck&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-35" parent="OpTAvtOvmZwIAuAuV4Do-33" style="rounded=0;whiteSpace=wrap;html=1;" value="Player" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-36" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="1835" y="992.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-37" parent="OpTAvtOvmZwIAuAuV4Do-36" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Attributes:&lt;div&gt;messageID&lt;/div&gt;&lt;div&gt;sendDate&lt;/div&gt;&lt;div&gt;content&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-38" parent="OpTAvtOvmZwIAuAuV4Do-36" style="rounded=0;whiteSpace=wrap;html=1;" value="Message" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-39" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="2100" y="992.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-40" parent="OpTAvtOvmZwIAuAuV4Do-39" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Attributes:&lt;div&gt;(none)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-41" parent="OpTAvtOvmZwIAuAuV4Do-39" style="rounded=0;whiteSpace=wrap;html=1;" value="PlayerDA" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-42" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="2370" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-43" parent="OpTAvtOvmZwIAuAuV4Do-42" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Attributes:&lt;div&gt;(none)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-44" parent="OpTAvtOvmZwIAuAuV4Do-42" style="rounded=0;whiteSpace=wrap;html=1;" value="MessageDA" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-45" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="1580" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-46" parent="OpTAvtOvmZwIAuAuV4Do-45" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Attributes:&lt;div&gt;parentID&lt;/div&gt;&lt;div&gt;name&lt;/div&gt;&lt;div&gt;phone&lt;/div&gt;&lt;div&gt;email&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-47" parent="OpTAvtOvmZwIAuAuV4Do-45" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-48" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="145" width="200" x="1580" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-49" parent="OpTAvtOvmZwIAuAuV4Do-48" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-50" parent="OpTAvtOvmZwIAuAuV4Do-48" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent" vertex="1">
+          <mxGeometry height="45" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-51" parent="OpTAvtOvmZwIAuAuV4Do-48" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="provide contact" vertex="1">
+          <mxGeometry height="100" width="100" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="OpTAvtOvmZwIAuAuV4Do-52" parent="OpTAvtOvmZwIAuAuV4Do-48" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="100" y="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
