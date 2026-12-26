@@ -1,5 +1,8 @@
 package domain;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
 
 public class TrialSession {
     private int sessionID; 
@@ -8,6 +11,9 @@ public class TrialSession {
     private LocalDate date;
     private String track;           
     private int capacity =20;
+    private String status ="Planned";
+    private String welfareOfficer;
+    private List<TrialInvitation> invitations= new ArrayList<>();
 
 
 
@@ -18,22 +24,63 @@ public class TrialSession {
     }
 
 
-    public boolean isFull(int invitedPlayers) {
-        return invitedPlayers >= capacity;
+
+    public boolean isFull() {
+        return invitations.size() >= capacity;
     }
-    public boolean matchesTrack(Player player) {
-        if (track.equals("Women")) {
-            return player.getGender().equals("Female");
-        }
-        return player.getGender().equals("Male");
+    public boolean trackMatches(Player player) {
+        return track.equals(player.getTrack());
     }
-    public boolean canBeConfirmed(boolean hasWelfareOfficer,boolean hasWomensScout) {
-        if (!hasWelfareOfficer) {
-            return false;
+    public InviteOutcome checkInvite(Player player) {
+        if (!trackMatches(player)) {
+            return InviteOutcome.TRACK_MISMATCH;
         }
-        return track.equals("Men") ||hasWomensScout;
+        if (isFull()) {
+            return InviteOutcome.SESSION_FULL;
+        }
+        return InviteOutcome.OK;
+    }
+    public TrialInvitation invite(Player player, LocalDate responseDeadline) {
+        TrialInvitation invitation = new TrialInvitation(this, player, responseDeadline);
+        invitations.add(invitation);
+        return invitation;
+    }
+    public void addInvitation(TrialInvitation invitation) {
+        invitations.add(invitation);
+    }
+    public boolean isWomenSession() {
+        return track.equals("Women");
+    }
+    public boolean hasWelfareOfficer() {
+        return welfareOfficer != null;
+    }
+    public ConfirmOutcome checkConfirm(boolean womenScoutAssigned) {
+        if (!hasWelfareOfficer()) {
+            return ConfirmOutcome.NO_WELFARE_OFFICER; }
+        if (isWomenSession()&& !womenScoutAssigned) {
+            return ConfirmOutcome.NO_WOMEN_SCOUT;
+        }
+        return ConfirmOutcome.CONFIRMED;
     }
 
+
+    public void confirm() {
+        status ="Confirmed";
+    }
+    public void assignWelfareOfficer(String officerName) {
+        welfareOfficer = officerName; }
+    public String getWelfareOfficer() {
+        return welfareOfficer;
+    }
+
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getStatus() {
+        return status;
+    }
 
 
     public void setSessionID(int sessionID){
@@ -58,4 +105,6 @@ public class TrialSession {
     public int getCapacity(){
         return capacity;
     }
+
+
 }

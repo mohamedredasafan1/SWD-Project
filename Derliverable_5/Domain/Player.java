@@ -36,6 +36,15 @@ public class Player {
     public boolean isUnder18() {
         return Period.between(dateOfBirth, LocalDate.now()).getYears() < 18;
     }
+
+    public int getAge() {
+    return Period.between(dateOfBirth, LocalDate.now()).getYears();
+    }
+    public String getTrack() {
+    if (gender.equals("Female")){
+        return "Women"; }
+    return "Men";
+    }
     public int getPlayerID() {
         return playerID;
     }

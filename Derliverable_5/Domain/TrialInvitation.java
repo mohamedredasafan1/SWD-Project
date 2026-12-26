@@ -21,10 +21,8 @@ public class TrialInvitation {
 
 
 
-    public String getReceiverName(){
-        if (player.isUnder18()){
-            return player.getParent().getName(); }
-        return player.getName();
+    public boolean isSentToParent(){
+    return player.isUnder18();
     }
 
 
