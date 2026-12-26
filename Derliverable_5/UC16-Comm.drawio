@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="hNxMvm_8o-BwJ2Lwuw63">
+    <mxGraphModel dx="849" dy="611" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VnPBflUPlupir-g2I3-b-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="315" as="sourcePoint" />
+            <mxPoint x="720" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="390" as="sourcePoint" />
+            <mxPoint x="960" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="920" y="250" as="sourcePoint" />
+            <mxPoint x="920" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Parent" vertex="1">
+          <mxGeometry height="60" width="30" x="30" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VnPBflUPlupir-g2I3-b-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="330" as="sourcePoint" />
+            <mxPoint x="310" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VnPBflUPlupir-g2I3-b-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="330" as="sourcePoint" />
+            <mxPoint x="810" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-17" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VnPBflUPlupir-g2I3-b-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="930" y="130" as="sourcePoint" />
+            <mxPoint x="990" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="930" y="345" as="sourcePoint" />
+            <mxPoint x="930" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="160" x="480" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="160" x="850" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="160" x="850" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="160" x="850" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="110" y="315" as="sourcePoint" />
+            <mxPoint x="160" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1: openInvitation(invID)&lt;div&gt;2[accept]: accept(invID)&lt;/div&gt;&lt;div&gt;3[decline]: decline(invID)&lt;/div&gt;&lt;div&gt;4[suggest another date]: suggestDate(invID, suggestedDate)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="330" x="110" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;u&gt;:InvitationController&lt;/u&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="530" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="440" as="sourcePoint" />
+            <mxPoint x="110" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.2[trial already took place]: showErrorMessage(&quot;Trial is over&quot;)&lt;div&gt;1.4[trial is still available]: showInvitationDetails(date, place)&lt;/div&gt;&lt;div&gt;2.2: showConfirmationMessage(&quot;Confirmed&quot;)&lt;/div&gt;&lt;div&gt;3.2:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;showConfirmationMessage(&quot;Decline confirmed&quot;)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4.2:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;showConfirmationMessage(&quot;Request sent&quot;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="440" x="80" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;u&gt;:TrialInvitation&lt;/u&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="900" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.1 over := isTrialOver()&lt;div&gt;1.3[trial is still available]: details := getDetails()&lt;/div&gt;&lt;div&gt;2.1: accept()&lt;/div&gt;&lt;div&gt;3.1: decline()&lt;/div&gt;&lt;div&gt;4.1:suggestDate(suggestedDate)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="370" x="560" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;u&gt;:Player&lt;/u&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="900" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2.1.1: setStatusToInTrial" vertex="1">
+          <mxGeometry height="30" width="160" x="930" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;u&gt;:TrialSession&lt;/u&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="900" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="VnPBflUPlupir-g2I3-b-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.1.1: over := trialIsOver()&lt;div&gt;1.3.1: (date, place) ;= getSuggestedDateDetails()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="300" x="630" y="555" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
