@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="AZVT-s4J0t6JeJPI4PsT">
+    <mxGraphModel dx="1159" dy="589" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mc3j9QDDCdlpgtHpxGX5-48" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="mc3j9QDDCdlpgtHpxGX5-47" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1060" y="160" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-1" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="20" width="240" x="720" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="&lt;span style=&quot;text-align: left;&quot;&gt;+getScoutActivity(youthCenterID): Array&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="240" x="720" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-3" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;div&gt;ScoutActivityHandler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="720" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-4" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="-youthCenterID: int {key}&lt;div&gt;-name: string&lt;/div&gt;&lt;div&gt;-government: string&lt;/div&gt;&lt;div&gt;-region: string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="1060" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-5" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="YouthCenter" vertex="1">
+          <mxGeometry height="30" width="210" x="1060" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-7" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="-logID: int {key}&lt;div&gt;-viewerType: string&lt;/div&gt;&lt;div&gt;-viewingDate: date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="1660" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-8" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Log" vertex="1">
+          <mxGeometry height="20" width="150" x="1660" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-9" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="+getScoutActivity(): Array" vertex="1">
+          <mxGeometry height="20" width="210" x="1060" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-12" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.669;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="ceaY7DFIyWSkhp6X5Dan-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1550" y="645" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-13" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="+getViewerID():string&lt;div&gt;+getViewingDate():date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="1660" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-14" edge="1" parent="1" source="ceaY7DFIyWSkhp6X5Dan-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.292;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1350" y="650.04" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-15" edge="1" parent="1" source="ceaY7DFIyWSkhp6X5Dan-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.431;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="ceaY7DFIyWSkhp6X5Dan-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-16" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;-playerID: int {key}&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-name: string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-dateOfBirth: date&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-gender: string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-position: string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-profileStatus: string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;-fedCheck: boolean&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="200" x="1350" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-17" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Player&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="1350" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="ceaY7DFIyWSkhp6X5Dan-18" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;+isAgeVerified():boolean&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;+getGender(): string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;+getDetails(): string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="1350" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

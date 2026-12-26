@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="juNZuM6-d_t7FmTodpFJ">
+    <mxGraphModel dx="1159" dy="589" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-1" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="20" width="160" x="420" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="20" width="160" x="420" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-3" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;div&gt;ScoutActivityHandler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="420" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-4" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="-youthCenterID: int {key}&lt;div&gt;-name: string&lt;/div&gt;&lt;div&gt;-government: string&lt;/div&gt;&lt;div&gt;-region: string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="680" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-5" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="YouthCenter" vertex="1">
+          <mxGeometry height="30" width="210" x="680" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-7" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Player" vertex="1">
+          <mxGeometry height="30" width="200" x="970" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-8" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="-logID: int {key}&lt;div&gt;-viewerType: string&lt;/div&gt;&lt;div&gt;-viewingDate: date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="1280" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-9" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Log" vertex="1">
+          <mxGeometry height="20" width="150" x="1280" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-18" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="" vertex="1">
+          <mxGeometry height="20" width="210" x="680" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-19" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="" vertex="1">
+          <mxGeometry height="20" width="200" x="970" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-20" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="-playerID: int {key}&lt;div&gt;-name: string&lt;/div&gt;&lt;div&gt;-dateOfBirth: date&lt;/div&gt;&lt;div&gt;-gender: string&lt;/div&gt;&lt;div&gt;-position: string&lt;/div&gt;&lt;div&gt;-profileStatus: string&lt;/div&gt;&lt;div&gt;-fedCheck: boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="200" x="970" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-21" edge="1" parent="1" source="-yIjS7kPIMoniT3bf3lF-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.669;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="-yIjS7kPIMoniT3bf3lF-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-22" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;align=left;" value="" vertex="1">
+          <mxGeometry height="20" width="150" x="1280" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-24" edge="1" parent="1" source="-yIjS7kPIMoniT3bf3lF-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.292;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="-yIjS7kPIMoniT3bf3lF-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-yIjS7kPIMoniT3bf3lF-25" edge="1" parent="1" source="-yIjS7kPIMoniT3bf3lF-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.431;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="-yIjS7kPIMoniT3bf3lF-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
